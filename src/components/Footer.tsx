@@ -101,7 +101,7 @@ const Footer: React.FC = () => {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             {/* Copyright */}
             <div className="text-gray-400 text-center md:text-left">
-              <p>© {currentYear} - <a href="https://manassesndombele.vercel.app/" className="underline">Manassés Ndombele</a>. Todos os direitos reservados.</p>
+              <p>© {currentYear} - <a href="https://manassesndombele.com" className="underline">Manassés Ndombele</a>. Todos os direitos reservados.</p>
             </div>
 
             {/* Legal Links */}
