@@ -70,7 +70,7 @@ const Footer: React.FC = () => {
                 <div>
                   <p className="text-gray-300 text-sm">E-mail:</p>
                   <a href="mailto:suporte@vendassemfronteiras.com" className="text-white hover:text-yellow-400 transition-colors">
-                    suporte@vendassemfronteiras.com
+                    suporte@vsf.com
                   </a>
                 </div>
               </div>
